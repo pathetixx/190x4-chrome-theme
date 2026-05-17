@@ -6,7 +6,7 @@
 
 [![version](https://img.shields.io/badge/version-1.2.0-ff1a3a?style=flat-square)](#changelog)
 [![Chrome](https://img.shields.io/badge/Chrome%2FChromium-theme-ff1a3a?style=flat-square)](https://developer.chrome.com/docs/extensions/develop/ui/themes)
-[![License](https://img.shields.io/badge/license-MIT-ff1a3a?style=flat-square)](../LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-ff1a3a?style=flat-square)](LICENSE)
 
 ---
 
