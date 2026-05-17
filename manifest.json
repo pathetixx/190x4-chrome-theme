@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "190x4 // Command Center",
+  "short_name": "190x4",
+  "version": "1.2.0",
+  "description": "Cyberpunk red-neon theme for Chrome — hex grid, scanlines, glitch wordmark, full incognito variant, widescreen/ultrawide NTP. Part of the 190x4 design system.",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame_inactive.png",
+      "theme_frame_incognito": "images/frame_incognito.png",
+      "theme_frame_incognito_inactive": "images/frame_incognito_inactive.png",
+      "theme_frame_overlay": "images/frame_overlay.png",
+      "theme_frame_overlay_inactive": "images/frame_overlay_inactive.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/tab_bg.png",
+      "theme_window_control_background": "images/window_control_bg.png",
+      "theme_ntp_background": "images/ntp.png",
+      "theme_ntp_attribution": "images/ntp_attribution.png"
+    },
+    "colors": {
+      "frame": [10, 10, 15],
+      "frame_inactive": [10, 10, 15],
+      "frame_incognito": [8, 5, 4],
+      "frame_incognito_inactive": [8, 5, 4],
+      "toolbar": [17, 17, 26, 0.96],
+      "tab_text": [255, 45, 77],
+      "tab_background_text": [154, 154, 168],
+      "tab_background_text_inactive": [110, 110, 124],
+      "bookmark_text": [232, 232, 236],
+      "button_background": [17, 17, 26],
+      "control_background": [10, 10, 15],
+      "toolbar_button_icon": [255, 45, 77],
+      "omnibox_background": [13, 13, 20],
+      "omnibox_text": [232, 232, 236],
+      "ntp_background": [6, 6, 10],
+      "ntp_text": [232, 232, 236],
+      "ntp_link": [255, 26, 58],
+      "ntp_header": [255, 26, 58],
+      "ntp_section": [17, 17, 26]
+    },
+    "tints": {
+      "buttons": [0.98, 0.70, 0.56],
+      "frame": [-1.0, -1.0, -1.0],
+      "frame_inactive": [-1.0, -1.0, -1.0],
+      "background_tab": [-1.0, -1.0, -1.0]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}
