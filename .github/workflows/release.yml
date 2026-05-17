@@ -1,0 +1,35 @@
+name: release
+
+# Tag-driven release: chrome-theme-vX.Y.Z -> publishes a Load-unpacked zip
+on:
+  push:
+    tags:
+      - 'chrome-theme-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build theme zip
+        id: v
+        run: |
+          set -euo pipefail
+          ver="${GITHUB_REF_NAME#chrome-theme-}"
+          echo "ver=${ver}" >> "$GITHUB_OUTPUT"
+          test -f manifest.json && test -d images
+          zip -r "190x4-chrome-theme-${ver}.zip" manifest.json images/
+          echo "asset=190x4-chrome-theme-${ver}.zip" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: 190x4 Chrome theme ${{ steps.v.outputs.ver }}
+          tag_name: ${{ github.ref_name }}
+          generate_release_notes: true
+          files: ${{ steps.v.outputs.asset }}
